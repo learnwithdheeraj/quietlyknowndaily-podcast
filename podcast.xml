@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Quietly Known: Hidden Rules of Money &amp; the Mind</title>
+    <link>https://topmate.io/quietlyknowndaily</link>
+    <language>en-us</language>
+    <copyright>© 2026 Quietly Known</copyright>
+    <lastBuildDate>Thu, 26 Nov 2026 14:23:27 +0000</lastBuildDate>
+    <atom:link href="https://learnwithdheeraj.github.io/quietlyknowndaily-podcast/podcast.xml" rel="self" type="application/rss+xml" />
+    <description>Short, deeply researched 9-minute audio documentaries exposing everyday pricing traps, behavioral finance secrets, corporate dark patterns, and salary negotiation psychology. Grab the FREE Top 7 Money Traps Cheat Sheet &amp; full 50-Rule Playbook at https://topmate.io/quietlyknowndaily</description>
+    <itunes:subtitle>Everyday pricing traps, behavioral finance &amp; quiet negotiation rules.</itunes:subtitle>
+    <itunes:author>Quietly Known</itunes:author>
+    <itunes:summary>Short, deeply researched 9-minute audio documentaries exposing everyday pricing traps, behavioral finance secrets, corporate dark patterns, and salary negotiation psychology. Grab the FREE Top 7 Money Traps Cheat Sheet &amp; full 50-Rule Playbook at https://topmate.io/quietlyknowndaily</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>Quietly Known</itunes:name>
+      <itunes:email>sai.sreedheeraj@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://learnwithdheeraj.github.io/quietlyknowndaily-podcast/cover.jpg" />
+    <image>
+      <url>https://learnwithdheeraj.github.io/quietlyknowndaily-podcast/cover.jpg</url>
+      <title>Quietly Known: Hidden Rules of Money &amp; the Mind</title>
+      <link>https://topmate.io/quietlyknowndaily</link>
+    </image>
+    <itunes:category text="Business">
+      <itunes:category text="Investing" />
+    </itunes:category>
+    <itunes:category text="Education">
+      <itunes:category text="Self-Improvement" />
+    </itunes:category>
+    <itunes:category text="Science">
+      <itunes:category text="Social Sciences" />
+    </itunes:category>
+    <item>
+      <title>EP01: Why You Buy Things You Don&#x27;t Need (The Psychology of Pricing)</title>
+      <description>Have you ever wondered why you walk into a store for milk and leave with seventy dollars worth of items? In this episode of Quietly Known, we deconstruct the seven psychological pricing traps used by the world&#x27;s largest corporations to influence your spending habits without you ever noticing. From the Decoy Effect to the Left-Digit illusion, learn the behavioral science behind your receipts and how to reclaim your financial agency today.
+
+FREE Top 7 Money Traps Cheat Sheet &amp; Full 50-Rule Playbook:
+https://topmate.io/quietlyknowndaily
+
+Recommended Books That Inspired This Episode:
+• The Psychology of Money (Morgan Housel): https://www.amazon.in/dp/9390166268?tag=quietlyknown-21
+• Never Split the Difference (Chris Voss): https://www.amazon.in/dp/B0HJ1XQRMB?tag=quietlyknown-21
+• Thinking, Fast and Slow (Daniel Kahneman): https://www.amazon.in/dp/0141033576?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Invisible Hand in Your Wallet
+1:51 The Science of the &#x27;Mental Anchor&#x27;
+3:42 How Markets Exploit Your Biology
+5:32 Three Moves to Beat the System
+7:14 The Path to Conscious Consumption
+
+Subscribe to @quietlyknowndaily for daily hidden rules of money, persuasion &amp; negotiation.
+
+#moneypsychology #hiddenrules #consumerpsychology #behavioralscience #quietlyknowndaily</description>
+      <itunes:summary>Have you ever wondered why you walk into a store for milk and leave with seventy dollars worth of items? In this episode of Quietly Known, we deconstruct the seven psychological pricing traps used by the world&#x27;s largest corporations to influence your spending habits without you ever noticing. From the Decoy Effect to the Left-Digit illusion, learn the behavioral science behind your receipts and how to reclaim your financial agency today.
+
+FREE Top 7 Money Traps Cheat Sheet &amp; Full 50-Rule Playbook:
+https://topmate.io/quietlyknowndaily
+
+Recommended Books That Inspired This Episode:
+• The Psychology of Money (Morgan Housel): https://www.amazon.in/dp/9390166268?tag=quietlyknown-21
+• Never Split the Difference (Chris Voss): https://www.amazon.in/dp/B0HJ1XQRMB?tag=quietlyknown-21
+• Thinking, Fast and Slow (Daniel Kahneman): https://www.amazon.in/dp/0141033576?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Invisible Hand in Your Wallet
+1:51 The Science of the &#x27;Mental Anchor&#x27;
+3:42 How Markets Exploit Your Biology
+5:32 Three Moves to Beat the System
+7:14 The Path to Conscious Consumption
+
+Subscribe to @quietlyknowndaily for daily hidden rules of money, persuasion &amp; negotiation.
+
+#moneypsychology #hiddenrules #consumerpsychology #behavioralscience #quietlyknowndaily</itunes:summary>
+      <enclosure url="https://learnwithdheeraj.github.io/quietlyknowndaily-podcast/audio/ep01_7_everyday_pricing_traps.mp3" length="8546158" type="audio/mpeg" />
+      <guid isPermaLink="false">yt_2026-11-26_7_everyday_pricing_traps_quietly_costing_y</guid>
+      <pubDate>Thu, 26 Nov 2026 14:23:27 +0000</pubDate>
+      <itunes:duration>08:54</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
