@@ -8,7 +8,7 @@
     <link>https://topmate.io/quietlyknowndaily</link>
     <language>en-us</language>
     <copyright>© 2026 Quietly Known</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 10:38:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:26:58 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/quietlyknowndaily-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Short, deeply researched 9-minute audio documentaries exposing everyday pricing traps, behavioral finance secrets, corporate dark patterns, and salary negotiation psychology. Grab the FREE Top 7 Money Traps Cheat Sheet &amp; full 50-Rule Playbook at https://topmate.io/quietlyknowndaily</description>
     <itunes:subtitle>Everyday pricing traps, behavioral finance &amp; quiet negotiation rules.</itunes:subtitle>
@@ -35,6 +35,68 @@
     <itunes:category text="Science">
       <itunes:category text="Social Sciences" />
     </itunes:category>
+    <item>
+      <title>The Subscription Trap: Why You Can&#x27;t Stop Paying</title>
+      <description>Tech companies use sophisticated psychological design known as &#x27;dark patterns&#x27; to keep you subscribed to services you no longer use. In this deep dive, we explore the behavioral economics behind these traps and provide three shame-free moves to reclaim your financial peace. Learn how to spot the &#x27;Roach Motel&#x27; and &#x27;Confirmshaming&#x27; before your next bank statement arrives.
+
+FREE Top 7 Money Traps Cheat Sheet &amp; Full 50-Rule Playbook:
+https://topmate.io/quietlyknowndaily
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/1agpomC176j58EeSsbQv9h
+• Apple Podcasts: https://podcasts.apple.com/podcast/quietly-known-hidden-rules-of-money-the-mind/id6839694220
+• Amazon Music &amp; Audible: https://music.amazon.com/podcasts/7ed34e56-7b6b-4e73-9118-aa9b69d60b43
+
+Recommended Books That Inspired This Episode:
+• The Psychology of Money (Morgan Housel): https://www.amazon.in/dp/9390166268?tag=quietlyknown-21
+• Thinking, Fast and Slow (Daniel Kahneman): https://www.amazon.in/dp/0141033576?tag=quietlyknown-21
+• Never Split the Difference (Chris Voss): https://www.amazon.in/dp/B0HJ1XQRMB?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Ghost in Your Bank Account
+1:58 The Architecture of Deception
+3:55 The High Interest Rate of Silence
+5:51 The Counter-Move: Reclaiming Agency
+7:40 The Bigger Picture
+
+Subscribe to @quietlyknowndaily for calm, research-backed truths on money psychology, decision clarity &amp; everyday behavior.
+
+#darkpatterns #personalfinance #psychology #techtrends #quietlyknowndaily</description>
+      <itunes:summary>Tech companies use sophisticated psychological design known as &#x27;dark patterns&#x27; to keep you subscribed to services you no longer use. In this deep dive, we explore the behavioral economics behind these traps and provide three shame-free moves to reclaim your financial peace. Learn how to spot the &#x27;Roach Motel&#x27; and &#x27;Confirmshaming&#x27; before your next bank statement arrives.
+
+FREE Top 7 Money Traps Cheat Sheet &amp; Full 50-Rule Playbook:
+https://topmate.io/quietlyknowndaily
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/1agpomC176j58EeSsbQv9h
+• Apple Podcasts: https://podcasts.apple.com/podcast/quietly-known-hidden-rules-of-money-the-mind/id6839694220
+• Amazon Music &amp; Audible: https://music.amazon.com/podcasts/7ed34e56-7b6b-4e73-9118-aa9b69d60b43
+
+Recommended Books That Inspired This Episode:
+• The Psychology of Money (Morgan Housel): https://www.amazon.in/dp/9390166268?tag=quietlyknown-21
+• Thinking, Fast and Slow (Daniel Kahneman): https://www.amazon.in/dp/0141033576?tag=quietlyknown-21
+• Never Split the Difference (Chris Voss): https://www.amazon.in/dp/B0HJ1XQRMB?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Ghost in Your Bank Account
+1:58 The Architecture of Deception
+3:55 The High Interest Rate of Silence
+5:51 The Counter-Move: Reclaiming Agency
+7:40 The Bigger Picture
+
+Subscribe to @quietlyknowndaily for calm, research-backed truths on money psychology, decision clarity &amp; everyday behavior.
+
+#darkpatterns #personalfinance #psychology #techtrends #quietlyknowndaily</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/quietlyknowndaily-podcast/releases/download/yt_2026-12-17_5_dark_patterns_tech_companies_use_to_keep/yt_2026-12-17_5_dark_patterns_tech_companies_use_to_keep.mp3" length="9242059" type="audio/mpeg" />
+      <guid isPermaLink="false">yt_2026-12-17_5_dark_patterns_tech_companies_use_to_keep</guid>
+      <pubDate>Thu, 17 Dec 2026 10:26:58 +0000</pubDate>
+      <itunes:duration>09:38</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The 23-Minute Attention Tax: Why You&#x27;re Always Tired</title>
       <description>Every time you &#x27;just check&#x27; a notification, you aren&#x27;t losing seconds—you are paying a massive cognitive tax that lasts nearly half an hour. We explore the breakthrough research from the University of California on &#x27;Attention Residue&#x27; and why your brain struggles to return to deep work. Learn how to reclaim your focus from the hidden systems designed to keep you distracted.
